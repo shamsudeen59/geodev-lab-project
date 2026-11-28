@@ -22,7 +22,23 @@ geodev-lab-project/
 │   │   ├── ward_population.csv
 │   │   ├── health_facilities.csv
 │   │   ├── garatu_health_facilities.csv
-│   │   └── garatu_ward.csv
+│   │   ├── garatu_ward.csv
+│   │   ├── dem.tif
+│   │   ├── garatu_dem.tif
+│   │   ├── garatu_dem.tif.aux.xml
+│   │   ├── landsat/
+│   │   │   ├── Landsat_QA_PIXEL.TIF
+│   │   │   ├── Landsat_SR_B4.TIF
+│   │   │   ├── Landsat_SR_B5.TIF
+│   │   │   ├── LC09_L2SP_191055_20260115_20260117_02_T1_SR_B4.TIF
+│   │   │   └── LC09_L2SP_191055_20260115_20260117_02_T1_SR_B5.TIF
+│   │   └── lga_facilities/
+│   │       ├── akinyele.csv
+│   │       ├── egbeda.csv
+│   │       ├── ibadan_north.csv
+│   │       ├── ibadan_north_east.csv
+│   │       ├── ibadan_south_west.csv
+│   │       └── ido.csv
 │   │
 │   └── processed/
 │       ├── wards.gpkg
@@ -35,7 +51,15 @@ geodev-lab-project/
 │       ├── garatu_facility_counts.gpkg
 │       ├── garatu_ward_validated.gpkg
 │       ├── garatu_coverage_analysis.gpkg
-│       └── garatu_facilities_with_ward.gpkg
+│       ├── garatu_facilities_with_ward.gpkg
+│       ├── dem_ibadan_north.tif
+│       ├── dem_wgs84.tif
+│       ├── garatu_dem_clipped.tif
+│       ├── garatu_dem_crs_corrected.tif
+│       ├── garatu_facilities_raster_values.gpkg
+│       ├── garatu_ndvi.tif
+│       ├── garatu_raster_statistics.csv
+│       └── ndvi.tif
 │
 ├── docs/
 │   ├── 01-project-brief.md       Week 1
@@ -43,49 +67,70 @@ geodev-lab-project/
 │   ├── 03-data-preparation.md    Week 3
 │   └── 04-month-1-summary.md     Week 4
 ├── month-03/
-│   ├── week-10/
-│   │   ├── README.md
-│   │   ├── csv_to_points.py
-│   │   ├── explore_layer.py
-│   │   ├── explore_pandas.py
-│   │   ├── facilities_map.png
-│   │   ├── filter_sort.py
-│   │   ├── geom_props.py
-│   │   ├── join_population.py
-│   │   ├── make_map.py
-│   │   ├── my_explore.py
-│   │   ├── my_join.py
-│   │   ├── my_map.png
-│   │   ├── my_map.py
-│   │   ├── my_points.py
-│   │   └── save_outputs.py
-│   └── week-11/
-│       ├── area_wrong_and_right.py
-│       ├── set_vs_to.py
-│       ├── one_point.py
-│       ├── spatial_ops.py
-│       ├── coverage_gap.py
-│       ├── nearest.py
-│       ├── clip_dissolve.py
-│       ├── my_crs.py
-│       ├── my_count.py
-│       ├── my_validity.py
-│       ├── my_reach.py
-│       ├── garatu_coverage_map.png
-│       ├── README.md
-│       └── fix_geometry.py
+    ├── week-10/
+    │   ├── README.md
+    │   ├── explore_pandas.py
+    │   ├── filter_sort.py
+    │   ├── explore_layer.py
+    │   ├── geom_props.py
+    │   ├── csv_to_points.py
+    │   ├── join_population.py
+    │   ├── make_map.py
+    │   ├── save_outputs.py
+    │   ├── facilities_map.png
+    │   ├── my_explore.py
+    │   ├── my_points.py
+    │   ├── my_join.py
+    │   ├── my_map.py
+    │   └── my_map.png
+    ├── week-11/
+    │   ├── area_wrong_and_right.py
+    │   ├── set_vs_to.py
+    │   ├── one_point.py
+    │   ├── spatial_ops.py
+    │   ├── coverage_gap.py
+    │   ├── nearest.py
+    │   ├── clip_dissolve.py
+    │   ├── my_crs.py
+    │   ├── my_count.py
+    │   ├── my_validity.py
+    │   ├── my_reach.py
+    │   ├── garatu_coverage_map.png
+    │   ├── README.md
+    │   └── fix_geometry.py
+    └── week-12/
+        ├── 01_inspect_data.py
+        ├── 02_clip_dem.py
+        ├── 03_calculate_ndvi.py
+        ├── 04_zonal_statistics.py
+        ├── 05_sample_facilities.py
+        ├── 06_plot_rasters.py
+        ├── check_raster_alignment.py
+        ├── clip_raster.py
+        ├── garatu_elevation_map.png
+        ├── garatu_ndvi_map.png
+        ├── inspect_raster.py
+        ├── ndvi.py
+        ├── ndvi_map.png
+        ├── pixel_coords.py
+        ├── plot_raster.py
+        ├── README.md
+        ├── read_values.py
+        ├── reproject_raster.py
+        ├── sample_points.py
+        └── zonal_stats.py
 ├── screenshots/
-│   ├── week5.png
-│   ├── week6.png
-│   ├── week7_01.png
-│   ├── week7_02.png
-│   ├── week7_03.png
-│   ├── week7_04.png
-│   ├── week8.png
-│   └── week9.png
+    ├── week5.png
+    ├── week6.png
+    ├── week7_01.png
+    ├── week7_02.png
+    ├── week7_03.png
+    ├── week7_04.png
+    ├── week8.png
+    └── week9.png
 ├── src/
-│   └── geodev_lab_project/
-│       └── __init__.py
+    └── geodev_lab_project/
+        └── __init__.py
 ├── .gitignore
 ├── analyse.py
 ├── check.py
@@ -142,7 +187,7 @@ This month, I learned how to use Python to read, inspect, and analyse data from 
 
 - [x] Week 10: GeoPandas, layers as tables
 - [x] Week 11: Coordinate reference systems and spatial operations
-- [ ] Week 12: Rasters with Rasterio
+- [] Week 12: Rasters with Rasterio
 - [ ] Week 13: Batch processing and automation
 - [ ] Week 14: Build week, your analysis pipeline 
 
