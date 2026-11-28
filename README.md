@@ -187,7 +187,7 @@ This month, I learned how to use Python to read, inspect, and analyse data from 
 
 - [x] Week 10: GeoPandas, layers as tables
 - [x] Week 11: Coordinate reference systems and spatial operations
-- [] Week 12: Rasters with Rasterio
+- [x] Week 12: Rasters with Rasterio
 - [ ] Week 13: Batch processing and automation
 - [ ] Week 14: Build week, your analysis pipeline 
 
