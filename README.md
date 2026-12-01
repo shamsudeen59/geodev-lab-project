@@ -16,16 +16,26 @@ This project uses GIS and spatial analysis to identify which parts of Garatu War
 Garatu-Ward-Health-Facility-Accessibility/
 
 geodev-lab-project/
-│
+├── docs/
+│   ├── 01-project-brief.md       Week 1
+│   ├── 02-data-notes.md          Week 2
+│   ├── 03-data-preparation.md    Week 3
+│   └── 04-month-1-summary.md     Week 4
 ├── data/
 │   ├── raw/
-│   │   ├── ward_population.csv
-│   │   ├── health_facilities.csv
-│   │   ├── garatu_health_facilities.csv
-│   │   ├── garatu_ward.csv
 │   │   ├── dem.tif
 │   │   ├── garatu_dem.tif
 │   │   ├── garatu_dem.tif.aux.xml
+│   │   ├── garatu_health_facilities.csv
+│   │   ├── garatu_ward.csv
+│   │   ├── health_facilities.csv
+│   │   ├── ward_population.csv
+│   │   ├── garatu_rasters_batch/
+│   │   │   ├── broken_test.tif
+│   │   │   ├── garatu_dem_crs_corrected.tif
+│   │   │   ├── Landsat_QA_PIXEL.TIF
+│   │   │   ├── Landsat_SR_B4.TIF
+│   │   │   └── Landsat_SR_B5.TIF
 │   │   ├── landsat/
 │   │   │   ├── Landsat_QA_PIXEL.TIF
 │   │   │   ├── Landsat_SR_B4.TIF
@@ -41,31 +51,39 @@ geodev-lab-project/
 │   │       └── ido.csv
 │   │
 │   └── processed/
-│       ├── wards.gpkg
-│       ├── roads.gpkg
-│       ├── facilities.gpkg
-│       ├── week10_outputs.gpkg
-│       ├── garatu_roads.gpkg
-│       ├── garatu_ward.gpkg
-│       ├── garatu_facilities.gpkg
-│       ├── garatu_facility_counts.gpkg
-│       ├── garatu_ward_validated.gpkg
-│       ├── garatu_coverage_analysis.gpkg
-│       ├── garatu_facilities_with_ward.gpkg
 │       ├── dem_ibadan_north.tif
 │       ├── dem_wgs84.tif
+│       ├── facilities.gpkg
+│       ├── garatu_coverage_analysis.gpkg
 │       ├── garatu_dem_clipped.tif
 │       ├── garatu_dem_crs_corrected.tif
+│       ├── garatu_facilities.gpkg
 │       ├── garatu_facilities_raster_values.gpkg
+│       ├── garatu_facilities_with_ward.gpkg
+│       ├── garatu_facility_counts.gpkg
 │       ├── garatu_ndvi.tif
 │       ├── garatu_raster_statistics.csv
-│       └── ndvi.tif
+│       ├── garatu_roads.gpkg
+│       ├── garatu_ward.gpkg
+│       ├── garatu_ward_validated.gpkg
+│       ├── ndvi.tif
+│       ├── roads.gpkg
+│       ├── wards.gpkg
+│       ├── week10_outputs.gpkg
+│       ├── garatu_clipped_rasters/
+│       │   ├── garatu_dem_crs_corrected_clipped.tif
+│       │   ├── Landsat_QA_PIXEL_clipped.tif
+│       │   ├── Landsat_SR_B4_clipped.tif
+│       │   └── Landsat_SR_B5_clipped.tif
+|       |
+│       └── lga_points/
+│           ├── akinyele.gpkg
+│           ├── egbeda.gpkg
+│           ├── ibadan_north.gpkg
+│           ├── ibadan_north_east.gpkg
+│           ├── ibadan_south_west.gpkg
+│           └── ido.gpkg
 │
-├── docs/
-│   ├── 01-project-brief.md       Week 1
-│   ├── 02-data-notes.md          Week 2
-│   ├── 03-data-preparation.md    Week 3
-│   └── 04-month-1-summary.md     Week 4
 ├── month-03/
     ├── week-10/
     │   ├── README.md
@@ -83,6 +101,7 @@ geodev-lab-project/
     │   ├── my_join.py
     │   ├── my_map.py
     │   └── my_map.png
+    |
     ├── week-11/
     │   ├── area_wrong_and_right.py
     │   ├── set_vs_to.py
@@ -98,27 +117,41 @@ geodev-lab-project/
     │   ├── garatu_coverage_map.png
     │   ├── README.md
     │   └── fix_geometry.py
-    └── week-12/
-        ├── 01_inspect_data.py
-        ├── 02_clip_dem.py
-        ├── 03_calculate_ndvi.py
-        ├── 04_zonal_statistics.py
-        ├── 05_sample_facilities.py
-        ├── 06_plot_rasters.py
-        ├── check_raster_alignment.py
-        ├── clip_raster.py
-        ├── garatu_elevation_map.png
-        ├── garatu_ndvi_map.png
-        ├── inspect_raster.py
-        ├── ndvi.py
-        ├── ndvi_map.png
-        ├── pixel_coords.py
-        ├── plot_raster.py
-        ├── README.md
-        ├── read_values.py
-        ├── reproject_raster.py
-        ├── sample_points.py
-        └── zonal_stats.py
+    |
+│   ├── week-12/
+│   │   ├── 01_inspect_data.py
+│   │   ├── 02_clip_dem.py
+│   │   ├── 03_calculate_ndvi.py
+│   │   ├── 04_zonal_statistics.py
+│   │   ├── 05_sample_facilities.py
+│   │   ├── 06_plot_rasters.py
+│   │   ├── check_raster_alignment.py
+│   │   ├── clip_raster.py
+│   │   ├── garatu_elevation_map.png
+│   │   ├── garatu_ndvi_map.png
+│   │   ├── inspect_raster.py
+│   │   ├── ndvi.py
+│   │   ├── ndvi_map.png
+│   │   ├── pixel_coords.py
+│   │   ├── plot_raster.py
+│   │   ├── README.md
+│   │   ├── read_values.py
+│   │   ├── reproject_raster.py
+│   │   ├── sample_points.py
+│   │   └── zonal_stats.py
+|   |
+│   └── week-13/
+│       ├── batch_clip.log
+│       ├── batch_clip.py
+│       ├── batch_clip_summary.csv
+│       ├── batch_convert.py
+│       ├── batch_run.log
+│       ├── batch_summary.csv
+│       ├── inspect_rasters.py
+│       ├── paths_demo.py
+│       ├── README.md
+│       └── verify_clipped_rasters.py
+|
 ├── screenshots/
     ├── week5.png
     ├── week6.png
@@ -188,7 +221,7 @@ This month, I learned how to use Python to read, inspect, and analyse data from 
 - [x] Week 10: GeoPandas, layers as tables
 - [x] Week 11: Coordinate reference systems and spatial operations
 - [x] Week 12: Rasters with Rasterio
-- [ ] Week 13: Batch processing and automation
+- [x] Week 13: Batch processing and automation
 - [ ] Week 14: Build week, your analysis pipeline 
 
 ---

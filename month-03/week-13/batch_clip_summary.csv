@@ -1,0 +1,6 @@
+file,status,width,height,crs,output
+broken_test.tif,failed,,,,
+garatu_dem_crs_corrected.tif,skipped,,,,data\processed\garatu_clipped_rasters\garatu_dem_crs_corrected_clipped.tif
+Landsat_QA_PIXEL.TIF,skipped,,,,data\processed\garatu_clipped_rasters\Landsat_QA_PIXEL_clipped.tif
+Landsat_SR_B4.TIF,skipped,,,,data\processed\garatu_clipped_rasters\Landsat_SR_B4_clipped.tif
+Landsat_SR_B5.TIF,skipped,,,,data\processed\garatu_clipped_rasters\Landsat_SR_B5_clipped.tif

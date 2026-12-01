@@ -1,0 +1,28 @@
+2026-11-28 05:18:43,833 | INFO | Starting batch processing.
+2026-11-28 05:18:43,834 | INFO | Found 6 CSV files.
+2026-11-28 05:18:45,597 | INFO | Created 29 records
+2026-11-28 05:18:45,752 | INFO | DONE: akinyele.csv | 29 points
+2026-11-28 05:18:45,885 | INFO | Created 15 records
+2026-11-28 05:18:45,910 | INFO | DONE: egbeda.csv | 15 points
+2026-11-28 05:18:45,977 | INFO | Created 28 records
+2026-11-28 05:18:46,020 | INFO | DONE: ibadan_north.csv | 28 points
+2026-11-28 05:18:46,090 | INFO | Created 21 records
+2026-11-28 05:18:46,160 | INFO | DONE: ibadan_north_east.csv | 21 points
+2026-11-28 05:18:46,241 | INFO | Created 17 records
+2026-11-28 05:18:46,275 | INFO | DONE: ibadan_south_west.csv | 17 points
+2026-11-28 05:18:46,343 | INFO | Created 10 records
+2026-11-28 05:18:46,371 | INFO | DONE: ido.csv | 10 points
+2026-11-28 05:18:46,383 | INFO | Batch processing completed.
+2026-11-28 05:18:46,383 | INFO | Summary saved to month-03\week-13\batch_summary.csv
+2026-11-28 05:18:46,385 | INFO | Elapsed time: 2.55 seconds
+2026-11-28 05:19:19,146 | INFO | Starting batch processing.
+2026-11-28 05:19:19,147 | INFO | Found 6 CSV files.
+2026-11-28 05:19:19,148 | INFO | SKIPPED: akinyele.csv already exists
+2026-11-28 05:19:19,148 | INFO | SKIPPED: egbeda.csv already exists
+2026-11-28 05:19:19,149 | INFO | SKIPPED: ibadan_north.csv already exists
+2026-11-28 05:19:19,149 | INFO | SKIPPED: ibadan_north_east.csv already exists
+2026-11-28 05:19:19,150 | INFO | SKIPPED: ibadan_south_west.csv already exists
+2026-11-28 05:19:19,152 | INFO | SKIPPED: ido.csv already exists
+2026-11-28 05:19:19,162 | INFO | Batch processing completed.
+2026-11-28 05:19:19,163 | INFO | Summary saved to month-03\week-13\batch_summary.csv
+2026-11-28 05:19:19,163 | INFO | Elapsed time: 0.02 seconds

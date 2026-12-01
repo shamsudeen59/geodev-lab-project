@@ -1,0 +1,96 @@
+2026-11-28 05:30:17,794 | INFO | Starting Garatu raster batch clipping.
+2026-11-28 05:30:17,928 | INFO | Found 5 raster files.
+2026-11-28 05:30:17,946 | INFO | GDAL signalled an error: err_no=4, msg="`data\\raw\\garatu_rasters_batch\\broken_test.tif' not recognized as being in a supported file format."
+2026-11-28 05:30:17,948 | ERROR | FAILED: broken_test.tif
+Traceback (most recent call last):
+  File "rasterio/_base.pyx", line 322, in rasterio._base.DatasetBase.__init__
+  File "rasterio/_base.pyx", line 234, in rasterio._base.open_dataset
+    return exc_wrap_pointer(hds)
+  File "rasterio/_err.pyx", line 359, in rasterio._err.exc_wrap_pointer
+rasterio._err.CPLE_OpenFailedError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 203, in main
+    result = clip_one_raster(raster_path, boundary)
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 111, in clip_one_raster
+    with rasterio.open(raster_path) as src:
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\env.py", line 464, in wrapper
+    return f(*args, **kwds)
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\__init__.py", line 379, in open
+    dataset = DatasetReader(path, driver=driver, sharing=sharing, thread_safe=thread_safe, **kwargs)
+  File "rasterio/_base.pyx", line 331, in rasterio._base.DatasetBase.__init__
+rasterio.errors.RasterioIOError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+2026-11-28 05:30:18,114 | INFO | DONE: garatu_dem_crs_corrected.tif | width: 772 | height: 781
+2026-11-28 05:30:18,312 | INFO | DONE: Landsat_QA_PIXEL.TIF | width: 792 | height: 800
+2026-11-28 05:30:18,369 | INFO | DONE: Landsat_SR_B4.TIF | width: 792 | height: 800
+2026-11-28 05:30:18,434 | INFO | DONE: Landsat_SR_B5.TIF | width: 792 | height: 800
+2026-11-28 05:30:18,443 | INFO | Batch clipping completed.
+2026-11-28 05:30:18,445 | INFO | Summary saved to month-03\week-13\batch_clip_summary.csv
+2026-11-28 05:30:18,445 | INFO | Elapsed time: 0.65 seconds
+2026-11-28 05:31:19,778 | INFO | Starting Garatu raster batch clipping.
+2026-11-28 05:31:19,880 | INFO | Found 5 raster files.
+2026-11-28 05:31:19,889 | INFO | GDAL signalled an error: err_no=4, msg="`data\\raw\\garatu_rasters_batch\\broken_test.tif' not recognized as being in a supported file format."
+2026-11-28 05:31:19,890 | ERROR | FAILED: broken_test.tif
+Traceback (most recent call last):
+  File "rasterio/_base.pyx", line 322, in rasterio._base.DatasetBase.__init__
+  File "rasterio/_base.pyx", line 234, in rasterio._base.open_dataset
+    return exc_wrap_pointer(hds)
+  File "rasterio/_err.pyx", line 359, in rasterio._err.exc_wrap_pointer
+rasterio._err.CPLE_OpenFailedError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 203, in main
+    result = clip_one_raster(raster_path, boundary)
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 111, in clip_one_raster
+    with rasterio.open(raster_path) as src:
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\env.py", line 464, in wrapper
+    return f(*args, **kwds)
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\__init__.py", line 379, in open
+    dataset = DatasetReader(path, driver=driver, sharing=sharing, thread_safe=thread_safe, **kwargs)
+  File "rasterio/_base.pyx", line 331, in rasterio._base.DatasetBase.__init__
+rasterio.errors.RasterioIOError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+2026-11-28 05:31:19,896 | INFO | SKIPPED: garatu_dem_crs_corrected.tif already exists
+2026-11-28 05:31:19,897 | INFO | SKIPPED: Landsat_QA_PIXEL.TIF already exists
+2026-11-28 05:31:19,897 | INFO | SKIPPED: Landsat_SR_B4.TIF already exists
+2026-11-28 05:31:19,898 | INFO | SKIPPED: Landsat_SR_B5.TIF already exists
+2026-11-28 05:31:19,908 | INFO | Batch clipping completed.
+2026-11-28 05:31:19,908 | INFO | Summary saved to month-03\week-13\batch_clip_summary.csv
+2026-11-28 05:31:19,909 | INFO | Elapsed time: 0.13 seconds
+2026-11-28 05:38:06,345 | INFO | Starting Garatu raster batch clipping.
+2026-11-28 05:38:06,451 | INFO | Found 5 raster files.
+2026-11-28 05:38:06,461 | INFO | GDAL signalled an error: err_no=4, msg="`data\\raw\\garatu_rasters_batch\\broken_test.tif' not recognized as being in a supported file format."
+2026-11-28 05:38:06,462 | ERROR | FAILED: broken_test.tif
+Traceback (most recent call last):
+  File "rasterio/_base.pyx", line 322, in rasterio._base.DatasetBase.__init__
+  File "rasterio/_base.pyx", line 234, in rasterio._base.open_dataset
+    return exc_wrap_pointer(hds)
+  File "rasterio/_err.pyx", line 359, in rasterio._err.exc_wrap_pointer
+rasterio._err.CPLE_OpenFailedError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 203, in main
+    result = clip_one_raster(raster_path, boundary)
+  File "C:\Users\DELL\geodev-lab-project\month-03\week-13\batch_clip.py", line 111, in clip_one_raster
+    with rasterio.open(raster_path) as src:
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\env.py", line 464, in wrapper
+    return f(*args, **kwds)
+  File "C:\Users\DELL\geodev-lab-project\.venv\Lib\site-packages\rasterio\__init__.py", line 379, in open
+    dataset = DatasetReader(path, driver=driver, sharing=sharing, thread_safe=thread_safe, **kwargs)
+  File "rasterio/_base.pyx", line 331, in rasterio._base.DatasetBase.__init__
+rasterio.errors.RasterioIOError: 'data\raw\garatu_rasters_batch\broken_test.tif' not recognized as being in a supported file format.
+2026-11-28 05:38:06,468 | INFO | SKIPPED: garatu_dem_crs_corrected.tif already exists
+2026-11-28 05:38:06,469 | INFO | SKIPPED: Landsat_QA_PIXEL.TIF already exists
+2026-11-28 05:38:06,469 | INFO | SKIPPED: Landsat_SR_B4.TIF already exists
+2026-11-28 05:38:06,470 | INFO | SKIPPED: Landsat_SR_B5.TIF already exists
+2026-11-28 05:38:06,480 | INFO | Batch clipping completed.
+2026-11-28 05:38:06,481 | INFO | Summary saved to month-03\week-13\batch_clip_summary.csv
+2026-11-28 05:38:06,481 | INFO | Elapsed time: 0.13 seconds
