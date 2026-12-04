@@ -1,0 +1,22 @@
+2026-12-04 11:47:14,063 | INFO | GARATU WEEK 14 PIPELINE STARTED
+2026-12-04 11:47:14,063 | INFO | Analysis CRS: EPSG:32632
+2026-12-04 11:47:14,064 | INFO | Facility reach: 5000 metres
+2026-12-04 11:47:14,064 | INFO | STAGE 1: LOADING INPUT DATA
+2026-12-04 11:47:14,212 | INFO | Ward features: 1
+2026-12-04 11:47:14,213 | INFO | Facility features: 16
+2026-12-04 11:47:14,213 | INFO | Road features: 495
+2026-12-04 11:47:14,213 | INFO | Ward table rows: 1
+2026-12-04 11:47:14,214 | INFO | STAGE 2: PREPARING DATA
+2026-12-04 11:47:14,288 | INFO | All vector layers prepared in EPSG:32632
+2026-12-04 11:47:14,289 | INFO | STAGE 3: RUNNING SPATIAL ANALYSIS
+2026-12-04 11:47:14,977 | INFO | Spatial indicators calculated.
+2026-12-04 11:47:14,978 | INFO | STAGE 4: CHECKING RESULTS
+2026-12-04 11:47:14,980 | INFO | Facility count check passed: 16 facilities.
+2026-12-04 11:47:14,981 | INFO | Ward metadata join check passed.
+2026-12-04 11:47:14,982 | INFO | Result checks completed.
+2026-12-04 11:47:14,983 | INFO | STAGE 5: EXPORTING RESULTS
+2026-12-04 11:47:15,193 | INFO | Created 1 records
+2026-12-04 11:47:17,138 | INFO | GeoPackage saved: C:\Users\DELL\geodev-lab-project\month-03\week-14\outputs\garatu_pipeline_results.gpkg
+2026-12-04 11:47:17,140 | INFO | CSV saved: C:\Users\DELL\geodev-lab-project\month-03\week-14\outputs\garatu_pipeline_results.csv
+2026-12-04 11:47:17,140 | INFO | Map saved: C:\Users\DELL\geodev-lab-project\month-03\week-14\outputs\garatu_pipeline_map.png
+2026-12-04 11:47:17,141 | INFO | PIPELINE COMPLETED SUCCESSFULLY.

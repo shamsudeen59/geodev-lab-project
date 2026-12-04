@@ -75,7 +75,7 @@ geodev-lab-project/
 │       │   ├── Landsat_QA_PIXEL_clipped.tif
 │       │   ├── Landsat_SR_B4_clipped.tif
 │       │   └── Landsat_SR_B5_clipped.tif
-|       |
+│       │
 │       └── lga_points/
 │           ├── akinyele.gpkg
 │           ├── egbeda.gpkg
@@ -85,39 +85,39 @@ geodev-lab-project/
 │           └── ido.gpkg
 │
 ├── month-03/
-    ├── week-10/
-    │   ├── README.md
-    │   ├── explore_pandas.py
-    │   ├── filter_sort.py
-    │   ├── explore_layer.py
-    │   ├── geom_props.py
-    │   ├── csv_to_points.py
-    │   ├── join_population.py
-    │   ├── make_map.py
-    │   ├── save_outputs.py
-    │   ├── facilities_map.png
-    │   ├── my_explore.py
-    │   ├── my_points.py
-    │   ├── my_join.py
-    │   ├── my_map.py
-    │   └── my_map.png
-    |
-    ├── week-11/
-    │   ├── area_wrong_and_right.py
-    │   ├── set_vs_to.py
-    │   ├── one_point.py
-    │   ├── spatial_ops.py
-    │   ├── coverage_gap.py
-    │   ├── nearest.py
-    │   ├── clip_dissolve.py
-    │   ├── my_crs.py
-    │   ├── my_count.py
-    │   ├── my_validity.py
-    │   ├── my_reach.py
-    │   ├── garatu_coverage_map.png
-    │   ├── README.md
-    │   └── fix_geometry.py
-    |
+│   ├── week-10/
+│   │   ├── README.md
+│   │   ├── explore_pandas.py
+│   │   ├── filter_sort.py
+│   │   ├── explore_layer.py
+│   │   ├── geom_props.py
+│   │   ├── csv_to_points.py
+│   │   ├── join_population.py
+│   │   ├── make_map.py
+│   │   ├── save_outputs.py
+│   │   ├── facilities_map.png
+│   │   ├── my_explore.py
+│   │   ├── my_points.py
+│   │   ├── my_join.py
+│   │   ├── my_map.py
+│   │   └── my_map.png
+│   │
+│   ├── week-11/
+│   │   ├── area_wrong_and_right.py
+│   │   ├── set_vs_to.py
+│   │   ├── one_point.py
+│   │   ├── spatial_ops.py
+│   │   ├── coverage_gap.py
+│   │   ├── nearest.py
+│   │   ├── clip_dissolve.py
+│   │   ├── my_crs.py
+│   │   ├── my_count.py
+│   │   ├── my_validity.py
+│   │   ├── my_reach.py
+│   │   ├── garatu_coverage_map.png
+│   │   ├── README.md
+│   │   └── fix_geometry.py
+│   │
 │   ├── week-12/
 │   │   ├── 01_inspect_data.py
 │   │   ├── 02_clip_dem.py
@@ -139,31 +139,42 @@ geodev-lab-project/
 │   │   ├── reproject_raster.py
 │   │   ├── sample_points.py
 │   │   └── zonal_stats.py
-|   |
-│   └── week-13/
-│       ├── batch_clip.log
-│       ├── batch_clip.py
-│       ├── batch_clip_summary.csv
-│       ├── batch_convert.py
-│       ├── batch_run.log
-│       ├── batch_summary.csv
-│       ├── inspect_rasters.py
-│       ├── paths_demo.py
+│   │
+│   ├── week-13/
+│   │   ├── batch_clip.log
+│   │   ├── batch_clip.py
+│   │   ├── batch_clip_summary.csv
+│   │   ├── batch_convert.py
+│   │   ├── batch_run.log
+│   │   ├── batch_summary.csv
+│   │   ├── inspect_rasters.py
+│   │   ├── paths_demo.py
+│   │   ├── README.md
+│   │   └── verify_clipped_rasters.py
+│   │
+│   └── week-14/
+│       ├── inspect_inputs.py
+│       ├── ward_tools.py
+│       ├── pipeline.py
 │       ├── README.md
-│       └── verify_clipped_rasters.py
-|
+│       └── outputs/
+│           ├── garatu_pipeline_results.gpkg
+│           ├── garatu_pipeline_results.csv
+│           ├── garatu_pipeline_map.png
+│           └── pipeline.log
+│
 ├── screenshots/
-    ├── week5.png
-    ├── week6.png
-    ├── week7_01.png
-    ├── week7_02.png
-    ├── week7_03.png
-    ├── week7_04.png
-    ├── week8.png
-    └── week9.png
+│   ├── week5.png
+│   ├── week6.png
+│   ├── week7_01.png
+│   ├── week7_02.png
+│   ├── week7_03.png
+│   ├── week7_04.png
+│   ├── week8.png
+│   └── week9.png
 ├── src/
-    └── geodev_lab_project/
-        └── __init__.py
+│   └── geodev_lab_project/
+│       └── __init__.py
 ├── .gitignore
 ├── analyse.py
 ├── check.py
@@ -222,8 +233,15 @@ This month, I learned how to use Python to read, inspect, and analyse data from 
 - [x] Week 11: Coordinate reference systems and spatial operations
 - [x] Week 12: Rasters with Rasterio
 - [x] Week 13: Batch processing and automation
-- [ ] Week 14: Build week, your analysis pipeline 
+- [x] Week 14: Build week, your analysis pipeline 
 
 ---
 
+## Month 3 Reflection
+
+This month, I learned how to use Python for geospatial analysis and automation. I gained practical experience working with vector and raster data, coordinate reference systems, spatial joins, buffering, and batch processing. One important thing I learned was how to organise code into reusable functions and combine different analysis steps into one automated pipeline. My independent project focused on health facility accessibility in Garatu Ward, where I analysed health facility locations, road networks, elevation and vegetation data. This helped me understand how Python can be used to solve real world geographical problems and produce reproducible GIS results.
+
+## Month 3 completed
+
+---
 For complete project details, see **[Project Brief](docs/01-project-brief.md)**
